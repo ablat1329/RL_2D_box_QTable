@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 *.log
+
+# local-only experiment scripts
+test_*
+
+# private local notes (not pushed)
+docs/script_notes.md
